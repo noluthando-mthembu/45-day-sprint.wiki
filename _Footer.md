@@ -1,0 +1,2 @@
+45-Day Accelerated Tech Training Programme
+A practical, day-by-day programme for Data Analytics, Software Development and AI Automation, supported by IT Support and Cybersecurity foundations. Designed for an absolute beginner using an 8 GB Windows 11 laptop.
